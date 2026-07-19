@@ -76,6 +76,7 @@ class DatabaseSeeder extends Seeder
                 ]));
             }
         }
+        
 
         // --- Admin ---
         User::create([
