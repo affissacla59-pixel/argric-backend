@@ -59,4 +59,11 @@ Route::middleware('auth:sanctum')->group(function () {
 
     // Avis
     Route::post('/orders/{order}/review', [ReviewController::class, 'store']);
+    // Administration
+    Route::get('/admin/stats', [\App\Http\Controllers\Api\AdminController::class, 'stats']);
+    Route::get('/admin/users', [\App\Http\Controllers\Api\AdminController::class, 'users']);
+    Route::delete('/admin/users/{user}', [\App\Http\Controllers\Api\AdminController::class, 'deleteUser']);
+    Route::get('/admin/listings', [\App\Http\Controllers\Api\AdminController::class, 'listings']);
+    Route::delete('/admin/listings/{listing}', [\App\Http\Controllers\Api\AdminController::class, 'deleteListing']);
+    Route::get('/admin/orders', [\App\Http\Controllers\Api\AdminController::class, 'orders']);
 });

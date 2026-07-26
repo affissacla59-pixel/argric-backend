@@ -66,4 +66,14 @@ class User extends Authenticatable
     {
         return $this->role === 'producteur';
     }
+
+    public function isAdmin(): bool
+    {
+        return $this->role === 'admin';
+    }
+
+    public function isAcheteur(): bool
+    {
+        return $this->role === 'acheteur';
+    }
 }
